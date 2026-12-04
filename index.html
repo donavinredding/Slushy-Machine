@@ -36,7 +36,9 @@ button,.button{display:inline-flex;justify-content:center;align-items:center;min
 <div id="sections"></div>
 <details id="guide" class="guide box"><summary>S1 machine quick guide</summary>
 <p><strong>Slushy fill limit:</strong> 40 fl oz. <strong>Ice cream fill limit:</strong> 24 fl oz. Follow the markings on your machine.</p>
-<p><strong>Frappé:</strong> Your printed guide says at least 5% sugar per batch and calls for allulose for sugar-free drinks. The exact allulose amount hasn’t been verified here.</p>
+<p><strong>Regular recipes:</strong> The printed S1 cookbook calls for at least 5% sugar in the full mix for Slush, Milkshake, Frappé and Ice Cream. Having sugar in the ingredient list does not prove the batch meets that minimum.</p>
+<p><strong>Recipes with allulose:</strong> The six recipes in that section each call for 1/4 cup (4 tablespoons) of <strong>liquid</strong> allulose for the specific amounts shown. This is not a universal ratio or a conversion to powdered allulose. Check drink labels if avoiding sugar.</p>
+<p><strong>Spiked Slush:</strong> Its mode page gives a 3.5%–17% alcohol range but does not state a 5% sugar rule.</p>
 <p><a href="https://manuals.plus/asin/B0H26WHYN1">Read the matching S1 digital guide</a> <span class="subtle">(not a scan of the printed cookbook).</span></p></details>
 <section id="qr-box" class="box block" hidden aria-labelledby="qr-title"><div id="qr-setup"><h2 id="qr-title">Print a QR sticker</h2><p class="subtle">Open your published recipe page first. Paste its public address here, not a GitHub repository link.</p>
 <form id="qr-form" class="row qr-form"><label>Public website URL<input type="url" id="qr-url" required placeholder="https://yourname.github.io/S1-Recipe-Book/" maxlength="200"></label><button type="submit" class="primary">Make QR</button><button id="print-qr" type="button" hidden>Print sticker</button></form><p id="qr-message" class="message" role="status"></p></div>
@@ -72,10 +74,861 @@ button,.button{display:inline-flex;justify-content:center;align-items:center;min
     "title": "Dutch Bros–style cold brew",
     "description": "Brew it in the Coffee Bear pitcher first. This is a homemade cold brew, not an official Dutch Bros recipe or an S1 frappé mix.",
     "yield": "About 34 fl oz after straining",
-    "tags": ["coffee bear", "private reserve", "iced coffee", "concentrate", "overnight"],
-    "ingredients": ["100 g coarse-ground Dutch Bros Private Reserve coffee", "40 fl oz (5 US cups) cold filtered water"],
-    "steps": ["Add the coarse grounds to the Coffee Bear mesh filter without packing them down.", "Slowly pour in 40 fl oz of cold filtered water and wet all the grounds.", "Cover and steep in the refrigerator for 12–15 hours.", "Lift out the filter and let it drain. Strain again if needed, then serve to taste."],
+    "tags": [
+      "coffee bear",
+      "private reserve",
+      "iced coffee",
+      "concentrate",
+      "overnight"
+    ],
+    "ingredients": [
+      "100 g coarse-ground Dutch Bros Private Reserve coffee",
+      "40 fl oz (5 US cups) cold filtered water"
+    ],
+    "steps": [
+      "Add the coarse grounds to the Coffee Bear mesh filter without packing them down.",
+      "Slowly pour in 40 fl oz of cold filtered water and wet all the grounds.",
+      "Cover and steep in the refrigerator for 12–15 hours.",
+      "Lift out the filter and let it drain. Strain again if needed, then serve to taste."
+    ],
     "notes": "The finished yield is an estimate. Use a scale for the grounds. Do not add grounds to the S1. If making a frappé, use strained coffee and follow the S1 instructions for the complete mix."
+  },
+  {
+    "id": "s1-book-4",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Pineapple Coconut Slush",
+    "description": "S1 Cookbook · p. 4",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "2 1/2 cans pineapple-coconut soda",
+      "1/4 cup white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix. The printed recipe does not specify the can size. Check the package and the finished volume.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-5",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Rose Soda Slush",
+    "description": "S1 Cookbook · p. 5",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "2 1/2 cans rose-flavored soda",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix. The printed recipe does not specify the can size. Check the package and the finished volume.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-6",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Strawberry Lemon Soda Slush",
+    "description": "S1 Cookbook · p. 6",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "2 1/2 cans strawberry-lemon soda",
+      "1/4 cup white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix. The printed recipe does not specify the can size. Check the package and the finished volume.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-7",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Mint & Lime Iced Tea Slush",
+    "description": "S1 Cookbook · p. 7",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "4 cups mint and lime iced tea",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix. The book does not specify whether the tea starts out sweetened. Use the actual tea’s sugar content when checking the batch.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-8",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Lime Cola Soda Slush",
+    "description": "S1 Cookbook · p. 8",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "2 1/2 cans cola",
+      "3 tablespoons white sugar",
+      "3 tablespoons lime juice"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix. The printed recipe does not specify the can size. Check the package and the finished volume.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-9",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Peach Green Tea Slush",
+    "description": "S1 Cookbook · p. 9",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "4 cups sweetened peach green tea",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-12",
+    "group": "s1",
+    "mode": "spiked",
+    "title": "Blueberry Rum Spiked Slush",
+    "description": "S1 Cookbook · p. 12",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "3 1/4 cups blueberry juice",
+      "3/4 cup rum",
+      "1/2 cup coconut water",
+      "6 tablespoons rock sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Spiked Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The Spiked Slush mode page gives a 3.5%–17% alcohol range and does not give a sugar percentage. Dissolve all the rock sugar before pouring.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-13",
+    "group": "s1",
+    "mode": "spiked",
+    "title": "Berry Mojito Spiked Slush",
+    "description": "S1 Cookbook · p. 13",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 3/4 cups mixed berry juice (strawberry, blueberry and raspberry)",
+      "2 tablespoons fresh lime juice",
+      "2 tablespoons white rum",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Spiked Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The Spiked Slush mode page gives a 3.5%–17% alcohol range and does not give a sugar percentage.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-14",
+    "group": "s1",
+    "mode": "spiked",
+    "title": "Coconut Margarita Spiked Slush",
+    "description": "S1 Cookbook · p. 14",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/2 cups coconut margarita drink mix",
+      "1 cup plus 2 tablespoons water",
+      "1/4 cup tequila",
+      "1/4 cup white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Spiked Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The Spiked Slush mode page gives a 3.5%–17% alcohol range and does not give a sugar percentage.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-15",
+    "group": "s1",
+    "mode": "spiked",
+    "title": "Mango Margarita Spiked Slush",
+    "description": "S1 Cookbook · p. 15",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/2 cups mango margarita drink mix",
+      "1 cup plus 2 tablespoons water",
+      "1/4 cup tequila",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Spiked Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The Spiked Slush mode page gives a 3.5%–17% alcohol range and does not give a sugar percentage.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-16",
+    "group": "s1",
+    "mode": "spiked",
+    "title": "Strawberry Vodka Spiked Slush",
+    "description": "S1 Cookbook · p. 16",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "3 1/3 cups strawberry juice",
+      "1/2 cup plus 2 tablespoons vodka",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Spiked Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The Spiked Slush mode page gives a 3.5%–17% alcohol range and does not give a sugar percentage.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-17",
+    "group": "s1",
+    "mode": "spiked",
+    "title": "Pineapple Champagne Spiked Slush",
+    "description": "S1 Cookbook · p. 17",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "3 1/3 cups pineapple nectar",
+      "1/2 cup plus 2 tablespoons champagne",
+      "2 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Spiked Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The Spiked Slush mode page gives a 3.5%–17% alcohol range and does not give a sugar percentage.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-20",
+    "group": "s1",
+    "mode": "shake",
+    "title": "Strawberry Milkshake",
+    "description": "S1 Cookbook · p. 20",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/3 cups whole milk",
+      "2/3 cup heavy cream",
+      "2 cups smooth purée made from fresh strawberries",
+      "1 1/4 teaspoons vanilla extract",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Milkshake preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-21",
+    "group": "s1",
+    "mode": "shake",
+    "title": "Rich Chocolate Hazelnut Milkshake",
+    "description": "S1 Cookbook · p. 21",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "2 1/4 cups chocolate milk",
+      "1 1/2 cups heavy cream",
+      "1/2 teaspoon vanilla extract",
+      "3 tablespoons white sugar",
+      "3 tablespoons chocolate-hazelnut spread",
+      "2 tablespoons cocoa powder"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Milkshake preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-22",
+    "group": "s1",
+    "mode": "shake",
+    "title": "Mango Milkshake",
+    "description": "S1 Cookbook · p. 22",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/3 cups whole milk",
+      "2/3 cup heavy cream",
+      "2 cups mango juice",
+      "1 1/4 teaspoons vanilla extract",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Milkshake preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-23",
+    "group": "s1",
+    "mode": "shake",
+    "title": "Hazelnut Milkshake",
+    "description": "S1 Cookbook · p. 23",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "2 cups whole milk",
+      "1 cup heavy cream",
+      "1 teaspoon vanilla extract",
+      "2 tablespoons white sugar",
+      "1/4 cup hazelnut syrup"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Milkshake preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-24",
+    "group": "s1",
+    "mode": "shake",
+    "title": "Orange Milkshake",
+    "description": "S1 Cookbook · p. 24",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/3 cups whole milk",
+      "2/3 cup heavy cream",
+      "2 cups orange juice",
+      "1 1/4 teaspoons vanilla extract",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Milkshake preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-25",
+    "group": "s1",
+    "mode": "shake",
+    "title": "Mixed Berry Milkshake",
+    "description": "S1 Cookbook · p. 25",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/3 cups whole milk",
+      "2/3 cup heavy cream",
+      "2 cups mixed berry juice",
+      "1 1/4 teaspoons vanilla extract",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Milkshake preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-28",
+    "group": "s1",
+    "mode": "frappe",
+    "title": "Classic Coffee Frappé",
+    "description": "S1 Cookbook · p. 28",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "4 cups brewed, cooled black coffee",
+      "3 tablespoons heavy cream",
+      "1/2 teaspoon vanilla extract",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Frappé preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix. The listed sugar amount is not a measured sugar percentage. Check the full mix, especially if starting with unsweetened coffee.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-29",
+    "group": "s1",
+    "mode": "frappe",
+    "title": "Vanilla Latte Frappé",
+    "description": "S1 Cookbook · p. 29",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "3 3/4 cups prepared latte",
+      "3 tablespoons heavy cream",
+      "1/2 teaspoon vanilla extract",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Frappé preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-30",
+    "group": "s1",
+    "mode": "frappe",
+    "title": "Blueberry Matcha Coffee Frappé",
+    "description": "S1 Cookbook · p. 30",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "3/4 cup brewed, cooled unsweetened coffee",
+      "Unsweetened brewed matcha, cooled, to taste (no amount specified)",
+      "2 tablespoons blueberry juice",
+      "2 tablespoons honey",
+      "3 tablespoons heavy cream",
+      "1/2 teaspoon vanilla extract"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Frappé preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix. Check that your finished mix reaches the 12 fl oz minimum. The matcha amount is not specified.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-31",
+    "group": "s1",
+    "mode": "frappe",
+    "title": "Coconut Coffee Frappé",
+    "description": "S1 Cookbook · p. 31",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "2 2/3 cups sweetened black coffee",
+      "2/3 cup full-fat coconut milk",
+      "2/3 cup full-fat coconut cream",
+      "1/4 cup white sugar",
+      "1 1/4 teaspoons vanilla extract"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Frappé preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-32",
+    "group": "s1",
+    "mode": "frappe",
+    "title": "Almond Frappé",
+    "description": "S1 Cookbook · p. 32",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1/2 cup plus 1 tablespoon extra-creamy almond milk",
+      "1/2 cup plus 1 tablespoon almond creamer",
+      "2 1/4 cups brewed, cooled black coffee",
+      "1/2 tablespoon vanilla extract",
+      "1/2 tablespoon ground cinnamon",
+      "6 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Frappé preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-33",
+    "group": "s1",
+    "mode": "frappe",
+    "title": "Coconut Caramel Frappé",
+    "description": "S1 Cookbook · p. 33",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1/2 cup plus 1 tablespoon full-fat coconut milk",
+      "1/2 cup plus 1 tablespoon coconut creamer",
+      "2 1/4 cups brewed, cooled black coffee",
+      "6 tablespoons caramel sauce",
+      "3 tablespoons white sugar"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Frappé preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-36",
+    "group": "s1",
+    "mode": "icecream",
+    "title": "Vanilla Ice Cream",
+    "description": "S1 Cookbook · p. 36",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/4 cups whole milk",
+      "1 1/4 cups light cream",
+      "1/2 cup vanilla syrup"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–24 fl oz and follow the vessel markings.",
+      "Start with the default Ice Cream preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-37",
+    "group": "s1",
+    "mode": "icecream",
+    "title": "Chocolate Ice Cream",
+    "description": "S1 Cookbook · p. 37",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/4 cups whole milk",
+      "1 1/4 cups light cream",
+      "1/2 cup chocolate syrup"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–24 fl oz and follow the vessel markings.",
+      "Start with the default Ice Cream preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-38",
+    "group": "s1",
+    "mode": "icecream",
+    "title": "Strawberry Ice Cream",
+    "description": "S1 Cookbook · p. 38",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/4 cups whole milk",
+      "1 1/4 cups light cream",
+      "1/2 cup strawberry syrup"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–24 fl oz and follow the vessel markings.",
+      "Start with the default Ice Cream preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-39",
+    "group": "s1",
+    "mode": "icecream",
+    "title": "Matcha Ice Cream",
+    "description": "S1 Cookbook · p. 39",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/4 cups whole milk",
+      "1 1/4 cups light cream",
+      "1/2 cup matcha syrup"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–24 fl oz and follow the vessel markings.",
+      "Start with the default Ice Cream preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-40",
+    "group": "s1",
+    "mode": "icecream",
+    "title": "Coffee Ice Cream",
+    "description": "S1 Cookbook · p. 40",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/4 cups whole milk",
+      "1 1/4 cups light cream",
+      "1/2 cup coffee syrup"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–24 fl oz and follow the vessel markings.",
+      "Start with the default Ice Cream preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-41",
+    "group": "s1",
+    "mode": "icecream",
+    "title": "Mango Ice Cream",
+    "description": "S1 Cookbook · p. 41",
+    "tags": [
+      "cookbook"
+    ],
+    "ingredients": [
+      "1 1/4 cups whole milk",
+      "1 1/4 cups light cream",
+      "1/2 cup mango syrup"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir until the sweetener dissolves and the mixture is smooth.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–24 fl oz and follow the vessel markings.",
+      "Start with the default Ice Cream preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "The mode page calls for at least 5% sugar in the full mix.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-44",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Grapefruit Soda Slush",
+    "description": "S1 Cookbook · p. 44 · Uses liquid allulose",
+    "tags": [
+      "cookbook",
+      "sugar free",
+      "sugar-free",
+      "allulose",
+      "liquid allulose"
+    ],
+    "ingredients": [
+      "2 1/2 cans diet grapefruit soda (12 fl oz per can)",
+      "1/4 cup liquid allulose"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir to distribute the liquid allulose.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "Use the listed liquid allulose amount for this recipe. The cookbook does not give a general conversion to powdered or granulated allulose.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-45",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Orange Sports Drink Slush",
+    "description": "S1 Cookbook · p. 45 · Uses liquid allulose",
+    "tags": [
+      "cookbook",
+      "sugar free",
+      "sugar-free",
+      "allulose",
+      "liquid allulose"
+    ],
+    "ingredients": [
+      "3 3/4 cups sugar-free orange sports drink",
+      "1/4 cup liquid allulose"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir to distribute the liquid allulose.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "Use the listed liquid allulose amount for this recipe. The cookbook does not give a general conversion to powdered or granulated allulose.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-46",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Simple Tea Slush",
+    "description": "S1 Cookbook · p. 46 · Uses liquid allulose",
+    "tags": [
+      "cookbook",
+      "sugar free",
+      "sugar-free",
+      "allulose",
+      "liquid allulose"
+    ],
+    "ingredients": [
+      "4 cups unsweetened tea",
+      "1/4 cup liquid allulose"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir to distribute the liquid allulose.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "Use the listed liquid allulose amount for this recipe. The cookbook does not give a general conversion to powdered or granulated allulose.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-47",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Lemon Seltzer Slush",
+    "description": "S1 Cookbook · p. 47 · Uses liquid allulose",
+    "tags": [
+      "cookbook",
+      "sugar free",
+      "sugar-free",
+      "allulose",
+      "liquid allulose"
+    ],
+    "ingredients": [
+      "4 cups lemon seltzer water",
+      "1/4 cup liquid allulose"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir to distribute the liquid allulose.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "Use the listed liquid allulose amount for this recipe. The cookbook does not give a general conversion to powdered or granulated allulose.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-48",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Cherry Sports Drink Slush",
+    "description": "S1 Cookbook · p. 48 · Uses liquid allulose",
+    "tags": [
+      "cookbook",
+      "sugar free",
+      "sugar-free",
+      "allulose",
+      "liquid allulose"
+    ],
+    "ingredients": [
+      "3 3/4 cups sugar-free cherry sports drink",
+      "1/4 cup liquid allulose"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir to distribute the liquid allulose.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Start with the default Slush preset. Adjust the temperature only if you want a different texture. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "Use the listed liquid allulose amount for this recipe. The cookbook does not give a general conversion to powdered or granulated allulose.",
+    "yield": "4 servings (cookbook estimate)"
+  },
+  {
+    "id": "s1-book-49",
+    "group": "s1",
+    "mode": "slush",
+    "title": "Coconut Lemonade Spiked Slush",
+    "description": "S1 Cookbook · p. 49 · Uses liquid allulose",
+    "tags": [
+      "cookbook",
+      "allulose",
+      "liquid allulose",
+      "spiked slush",
+      "contains alcohol"
+    ],
+    "ingredients": [
+      "1 2/3 cups unsweetened canned coconut milk",
+      "1 2/3 cups lite lemonade",
+      "1/2 cup light rum",
+      "3 tablespoons fresh lemon juice",
+      "1/4 cup liquid allulose"
+    ],
+    "steps": [
+      "Combine the ingredients in a pitcher. Stir to distribute the liquid allulose.",
+      "Chill the mix and measure it before pouring. For this setting, keep the batch within 12–40 fl oz and follow the vessel markings.",
+      "Verify the correct preset before starting: this recipe’s title says “Spiked,” but its printed directions say Slush. When the machine signals it is ready, dispense and serve."
+    ],
+    "notes": "Use the listed liquid allulose amount for this recipe. The cookbook does not give a general conversion to powdered or granulated allulose. Contains alcohol. The recipe title says “Spiked,” but its directions name the Slush setting. Check the printed directions and machine guidance before choosing a preset. Lite lemonade can still contain sugar; check its label.",
+    "yield": "4 servings (cookbook estimate)"
   }
 ]
 </script>
@@ -2399,11 +3252,29 @@ const norm = value => value.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
 const plural = n => n === 1 ? 'recipe' : 'recipes';
 function valid(items){return Array.isArray(items)&&items.every(r=>r&&typeof r.title==='string'&&typeof r.id==='string'&&Object.hasOwn(groups,r.group)&&Object.hasOwn(modes,r.mode)&&['description','yield','notes'].every(k=>typeof r[k]==='string')&&['tags','ingredients','steps'].every(k=>Array.isArray(r[k])&&r[k].every(i=>typeof i==='string')))&&new Set(items.map(r=>r.id)).size===items.length;}
 let storageAvailable=true;
-try{const saved=JSON.parse(localStorage.getItem(storageKey));if(saved?.base===baseKey&&valid(saved.drafts))drafts=saved.drafts;}catch{storageAvailable=false;}
+try{
+  const saved=JSON.parse(localStorage.getItem(storageKey));
+  if(saved?.base===baseKey&&valid(saved.drafts))drafts=saved.drafts;
+  else if(typeof saved?.base==='string'&&valid(saved.drafts)){
+    // EDIT:DRAFT_MIGRATION — keep local changes when a release only adds new recipes.
+    const oldBase=JSON.parse(saved.base);
+    const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+    if(valid(oldBase)&&oldBase.every(old=>same(old,initial.find(r=>r.id===old.id)))){
+      const oldIds=new Set(oldBase.map(r=>r.id));
+      const newItems=initial.filter(r=>!oldIds.has(r.id));
+      const draftIds=new Set(saved.drafts.map(r=>r.id));
+      if(!newItems.some(r=>draftIds.has(r.id))){
+        drafts=[...saved.drafts,...newItems];
+        localStorage.setItem(storageKey,JSON.stringify({base:baseKey,drafts}));
+      }
+    }
+  }
+}catch{storageAvailable=false;}
 for(const id of ['filter-mode','edit-mode']){
   const select=$(id);
   if(id==='filter-mode'){const option=elt('option','All modes');option.value='';select.append(option);}
   for(const [value,label] of Object.entries(modes)){const option=elt('option',label);option.value=value;select.append(option);}
+  if(id==='filter-mode'){const option=elt('option','Uses liquid allulose');option.value='allulose';select.append(option);}
 }
 
 // EDIT:READER — matching, cookbook filters, and accessible recipe cards.
@@ -2413,10 +3284,11 @@ function recipeCard(r, expanded=false){
   if(r.description)article.append(elt('p',r.description,'summary'));
   if(r.yield)article.append(elt('p','Yield: '+r.yield,'summary'));
   const detail=elt('details');detail.open=expanded;detail.append(elt('summary','Ingredients & steps'));
+  if(r.notes && r.group==='s1')detail.append(elt('h4','Before you pour'),elt('p',r.notes,'note'));
   for(const [key,label,tag] of [['ingredients','Ingredients','ul'],['steps','Steps','ol']]){
     const list=elt(tag);for(const value of r[key])list.append(elt('li',value));detail.append(elt('h4',label),list);
   }
-  if(r.notes)detail.append(elt('p',r.notes,'note'));
+  if(r.notes && r.group!=='s1')detail.append(elt('p',r.notes,'note'));
   article.append(detail);return article;
 }
 function renderReader(){
@@ -2424,7 +3296,7 @@ function renderReader(){
   $('sections').replaceChildren();
   const displayed=initial.filter(r=>{
     const match=norm([r.title,r.description,r.yield,r.notes,modes[r.mode],...r.tags,...r.ingredients].join(' '));
-    return (group==='all'||r.group===group)&&(!mode||r.mode===mode)&&query.every(q=>match.includes(q));
+    return (group==='all'||r.group===group)&&(!mode||(mode==='allulose'?r.ingredients.some(i=>norm(i).includes('liquid allulose')):r.mode===mode))&&query.every(q=>match.includes(q));
   });
   $('count').textContent=displayed.length+' '+plural(displayed.length);
   for(const key of (group==='all'?['s1','mine']:[group])){
